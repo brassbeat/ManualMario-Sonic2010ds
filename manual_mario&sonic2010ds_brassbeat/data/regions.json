@@ -1,0 +1,426 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Warps": {
+    "starting": "true",
+    "connects_to": [
+      "Frostown 2",
+      "Sparkleton 1",
+      "Sparkleton 2",
+      "Polastraits 1",
+      "Polastraits 2 Center",
+      "Cubyrinth 1",
+      "Cubyrinth 2",
+      "Icepeak 1",
+      "Icepeak 2",
+      "Blizland 1 West",
+      "Blizland 2 Center"
+    ],
+    "exit_requires": {
+      "Frostown 2": "|Has Frostown Warp|",
+      "Sparkleton 1": "|Has Sparkleton 1 Warp|",
+      "Sparkleton 2": "|Has Sparkleton 2 Warp|",
+      "Polastraits 1": "|Has Polastraits 1 Warp|",
+      "Polastraits 2 Center": "|Has Polastraits 2 Warp|",
+      "Cubyrinth 1": "|Has Cubyrinth 1 Warp|",
+      "Cubyrinth 2": "|Has Cubyrinth 2 Warp|",
+      "Icepeak 1": "|Has Icepeak 1 Warp|",
+      "Icepeak 2": "|Has Icepeak 2 Warp|",
+      "Blizland 1 West": "|Has Blizland 1 Warp|",
+      "Blizland 2 Center": "|Has Blizland 2 Warp|"
+    }
+  },
+  "Frostown 1": {
+    "connects_to": [
+      "Frostown Midboss",
+      "Frostown Behind Tails Gate"
+    ],
+    "exit_requires": {
+      "Frostown Midboss": "|Frostown Midboss Ice Wall Removal|",
+      "Frostown Behind Tails Gate": "|Has Tails|"
+    }
+  },
+  "Frostown Midboss": {
+    "connects_to": [
+      "Frostown 1",
+      "Frostown 2"
+    ],
+    "exit_requires": {
+      "Frostown 1": "|Has Frostown Midboss| AND |Frostown Midboss Ice Wall Removal|",
+      "Frostown 2": "|Has Frostown Midboss|"
+    }
+  },
+  "Frostown Behind Tails Gate": {},
+  "Frostown 2": {
+    "starting": "false",
+    "connects_to": [
+      "Frostown Midboss",
+      "Frostown Boss",
+      "Frostown Behind Thwomp",
+      "Frostown Behind Amy Gate",
+      "Warps",
+      "Polastraits 1",
+      "Icepeak 1"
+    ],
+    "exit_requires": {
+      "Frostown Midboss": "",
+      "Frostown Boss": "|Frostown Boss Ice Wall Removal|",
+      "Frostown Behind Thwomp": "|Has Peach|",
+      "Frostown Behind Amy Gate": "|Has Amy|",
+      "Warps": "",
+      "Polastraits 1": "|Blue Gondolas|",
+      "Icepeak 1": "|Pink Gondolas|"
+    }
+  },
+  "Frostown Boss": {
+    "connects_to": [
+      "Frostown 2",
+      "Sparkleton 1"
+    ],
+    "exit_requires": {
+      "Frostown 2": "|Has Frostown Boss| AND |Frostown Boss Ice Wall Removal|",
+      "Sparkleton 1": "|Has Frostown Boss| AND |Cannons|"
+    }
+  },
+  "Frostown Behind Thwomp": {},
+  "Frostown Behind Amy Gate": {},
+  "Sparkleton 1": {
+    "connects_to": [
+      "Frostown Boss",
+      "Sparkleton Midboss",
+      "Warps"
+    ],
+    "exit_requires": {
+      "Frostown Boss": "|Cannons|",
+      "Sparkleton Midboss": "|Sparkleton Midboss Ice Wall Removal|",
+      "Warps": ""
+    }
+  },
+  "Sparkleton Midboss": {
+    "connects_to": [
+      "Sparkleton 1",
+      "Sparkleton 2"
+    ],
+    "exit_requires": {
+      "Sparkleton 1": "|Has Sparkleton Midboss| AND |Sparkleton Midboss Ice Wall Removal|",
+      "Sparkleton 2": "|Has Sparkleton Midboss|"
+    }
+  },
+  "Sparkleton 2": {
+    "connects_to": [
+      "Sparkleton Midboss",
+      "Sparkleton Boss",
+      "Sparkleton Behind Yoshi Gate",
+      "Warps"
+    ],
+    "exit_requires": {
+      "Sparkleton Midboss": "",
+      "Sparkleton Boss": "|Sparkleton Boss Ice Wall Removal| AND |Can Use Pipes|",
+      "Sparkleton Behind Yoshi Gate": "|Has Yoshi| AND |Can Use Pipes|",
+      "Warps": ""
+    }
+  },
+  "Sparkleton Boss": {
+    "connects_to": [
+      "Sparkleton 2",
+      "Polastraits 1"
+    ],
+    "exit_requires": {
+      "Sparkleton 2": "|Has Sparkleton Boss| AND |Sparkleton Boss Ice Wall Removal|",
+      "Polastraits 1": "|Has Sparkleton Boss| AND |Cannons|"
+    }
+  },
+  "Sparkleton Behind Yoshi Gate": {
+    "connects_to": [
+      "Blizland 1 East"
+    ],
+    "exit_requires": {
+      "Blizland 1 East": "|Pink Gondolas|"
+    }
+  },
+  "Sparkleton in Front of Shadow Gate": {
+    "connects_to": [
+      "Sparkleton 2",
+      "Sparkleton Behind Shadow Gate"
+    ],
+    "exit_requires": {
+      "Sparkleton 2": "|Can Use Drop Bridges|",
+      "Sparkleton Behind Shadow Gate": "|Has Shadow|"
+    }
+  },
+  "Sparkleton Behind Shadow Gate": {},
+  "Polastraits 1": {
+    "connects_to": [
+      "Sparkleton Boss",
+      "Polastraits Midboss",
+      "Polastraits Ice Rink",
+      "Frostown 2",
+      "Warps"
+    ],
+    "exit_requires": {
+      "Sparkleton Boss": "|Cannons|",
+      "Polastraits Midboss": "|Polastraits Midboss Ice Wall Removal|",
+      "Polastraits Ice Rink": "|Has Knuckles|",
+      "Frostown 2": "|Blue Gondolas|",
+      "Warps": ""
+    }
+  },
+  "Polastraits Midboss": {
+    "connects_to": [
+      "Polastraits 1",
+      "Polastraits 2 South"
+    ],
+    "exit_requires": {
+      "Polastraits 1": "|Has Polastraits Midboss| AND |Polastraits Midboss Ice Wall Removal|",
+      "Polastraits 2 South": "|Has Polastraits Midboss|"
+    }
+  },
+  "Polastraits Ice Rink": {},
+  "Polastraits 2 South": {
+    "connects_to": [
+      "Polastraits Midboss",
+      "Polastraits 2 Center"
+    ],
+    "exit_requires": {
+      "Polastraits Midboss": "",
+      "Polastraits 2 Center": "|Can Use Spin Dash|"
+    }
+  },
+  "Polastraits 2 Center": {
+    "connects_to": [
+      "Polastraits 2 South",
+      "Polastraits 2 North",
+      "Warps",
+      "Icepeak 1"
+    ],
+    "exit_requires": {
+      "Polastraits 2 South": "|Can Use Spin Dash|",
+      "Polastraits 2 North": "|Can Use Spin Dash|",
+      "Warps": "",
+      "Icepeak 1": "|Yellow Gondolas|"
+    }
+  },
+  "Polastraits 2 North": {
+    "connects_to": [
+      "Polastraits 2 Center",
+      "Polastraits Boss",
+      "Polastraits Race Area"
+    ],
+    "exit_requires": {
+      "Polastraits 2 Center": "|Can Use Spin Dash|",
+      "Polastraits Boss": "|Polastraits Boss Ice Wall Removal|",
+      "Polastraits Race Area": "|Has Donkey Kong|"
+    }
+  },
+  "Polastraits Boss": {
+    "connects_to": [
+      "Polastraits 2 North",
+      "Cubyrinth 1"
+    ],
+    "exit_requires": {
+      "Polastraits 2 North": "|Has Polastraits Boss| AND |Polastraits Boss Ice Wall Removal|",
+      "Cubyrinth 1": "|Has Polastraits Boss| AND |Cannons|"
+    }
+  },
+  "Polastraits Race Area": {
+    "connects_to": [
+      "Polastraits Behind Race"
+    ]
+  },
+  "Polastraits Behind Race": {},
+  "Cubyrinth 1": {
+    "connects_to": [
+      "Polastraits Boss",
+      "Cubyrinth Midboss",
+      "Cubyrinth Behind Charmy",
+      "Warps",
+      "Sparkleton in Front of Shadow Gate"
+    ],
+    "exit_requires": {
+      "Polastraits Boss": "|Cannons|",
+      "Cubyrinth Midboss": "|Cubyrinth Midboss Ice Wall Removal|",
+      "Cubyrinth Behind Charmy": "|Has Vector|",
+      "Warps": "",
+      "Sparkleton in Front of Shadow Gate": "|Blue Gondolas|"
+    }
+  },
+  "Cubyrinth Midboss": {
+    "connects_to": [
+      "Cubyrinth 1",
+      "Cubyrinth 2"
+    ],
+    "exit_requires": {
+      "Cubyrinth 1": "|Has Cubyrinth Midboss| AND |Cubyrinth Midboss Ice Wall Removal|",
+      "Cubyrinth 2": "|Has Cubyrinth Midboss|"
+    }
+  },
+  "Cubyrinth Behind Charmy": {},
+  "Cubyrinth 2": {
+    "connects_to": [
+      "Cubyrinth 1",
+      "Cubyrinth Midboss",
+      "Cubyrinth Boss",
+      "Cubyrinth Secret Room",
+      "Warps",
+      "Blizland 1 West"
+    ],
+    "exit_requires": {
+      "Cubyrinth 1": "|Can Use Drop Bridges|",
+      "Cubyrinth Midboss": "",
+      "Cubyrinth Boss": "|Cubyrinth Boss Ice Wall Removal|",
+      "Cubyrinth Secret Room": "|Has Waluigi| AND |Can Use Springs|",
+      "Warps": "",
+      "Blizland 1 West": "|Yellow Gondolas|"
+    }
+  },
+  "Cubyrinth Boss": {
+    "connects_to": [
+      "Cubyrinth 2",
+      "Icepeak 1"
+    ],
+    "exit_requires": {
+      "Cubyrinth 2": "|Has Cubyrinth Boss| AND |Cubyrinth Boss Ice Wall Removal|",
+      "Icepeak 1": "|Has Cubyrinth Boss| AND |Cannons|"
+    }
+  },
+  "Cubyrinth Secret Room": {},
+  "Icepeak 1": {
+    "connects_to": [
+      "Cubyrinth Boss",
+      "Icepeak Midboss",
+      "Frostown 2",
+      "Warps",
+      "Polastraits 2 Center"
+    ],
+    "exit_requires": {
+      "Cubyrinth Boss": "|Cannons|",
+      "Icepeak Midboss": "|Icepeak Midboss Ice Wall Removal|",
+      "Frostown 2": "|Pink Gondolas|",
+      "Warps": "",
+      "Polastraits 2 Center": "|Yellow Gondolas|"
+    }
+  },
+  "Icepeak Midboss": {
+    "connects_to": [
+      "Icepeak 1",
+      "Icepeak 2"
+    ],
+    "exit_requires": {
+      "Icepeak 1": "|Has Icepeak Midboss| AND |Icepeak Midboss Ice Wall Removal|",
+      "Icepeak 2": "|Has Icepeak Midboss|"
+    }
+  },
+  "Icepeak 2": {
+    "connects_to": [
+      "Icepeak Midboss",
+      "Icepeak Boss",
+      "Icepeak Behind Flower Field",
+      "Warps"
+    ],
+    "exit_requires": {
+      "Icepeak Midboss": "",
+      "Icepeak Boss": "|Icepeak Boss Ice Wall Removal|",
+      "Icepeak Behind Flower Field": "|Has Daisy|",
+      "Warps": ""
+    }
+  },
+  "Icepeak Boss": {
+    "connects_to": [
+      "Icepeak 2",
+      "Blizland 1 West"
+    ],
+    "exit_requires": {
+      "Icepeak 2": "|Has Icepeak Boss| AND |Icepeak Boss Ice Wall Removal|",
+      "Blizland 1 West": "|Has Icepeak Boss| AND |Cannons|"
+    }
+  },
+  "Icepeak Behind Flower Field": {},
+  "Blizland 1 West": {
+    "connects_to": [
+      "Icepeak Boss",
+      "Blizland 1 East",
+      "Warps",
+      "Cubyrinth 2"
+    ],
+    "exit_requires": {
+      "Icepeak Boss": "|Cannons|",
+      "Blizland 1 East": "|Can Use Pipes|",
+      "Warps": "",
+      "Cubyrinth 2": "|Yellow Gondolas|"
+    }
+  },
+  "Blizland 1 East": {
+    "connects_to": [
+      "Blizland 1 West",
+      "Blizland Midboss",
+      "Sparkleton Behind Yoshi Gate"
+    ],
+    "exit_requires": {
+      "Blizland 1 West": "|Can Use Pipes| OR (|Blizland Ski Lifts| AND |Can Use Drop Bridges|)",
+      "Blizland Midboss": "|Blizland Midboss Ice Wall Removal| AND |Blizland Ski Lifts| AND |Can Use Drop Bridges|",
+      "Sparkleton Behind Yoshi Gate": "|Pink Gondolas|"
+    }
+  },
+  "Blizland Midboss": {
+    "connects_to": [
+      "Blizland 1 East",
+      "Blizland 2 Before Wario Minigame"
+    ],
+    "exit_requires": {
+      "Blizland 1 East": "|Has Blizland Midboss| AND |Blizland Midboss Ice Wall Removal|",
+      "Blizland 2 Before Wario Minigame": "|Has Blizland Midboss|"
+    }
+  },
+  "Blizland 2 Before Wario Minigame": {
+    "connects_to": [
+      "Blizland 1 West",
+      "Blizland Midboss",
+      "Blizland 2 Wario Minigame"
+    ],
+    "exit_requires": {
+      "Blizland 1 West": "|Can Use Drop Bridges|",
+      "Blizland Midboss": "",
+      "Blizland 2 Wario Minigame": ""
+    }
+  },
+  "Blizland 2 Wario Minigame": {
+    "connects_to": [
+      "Blizland 2 Before Wario Minigame",
+      "Blizland 2 West"
+    ],
+    "exit_requires": {
+      "Blizland 2 Before Wario Minigame": "|Has Wario|",
+      "Blizland 2 West": "|Has Wario| AND |Can Use Springs|"
+    }
+  },
+  "Blizland 2 West": {
+    "connects_to": [
+      "Blizland 2 Wario Minigame",
+      "Blizland 2 Center"
+    ],
+    "exit_requires": {
+      "Blizland 2 Wario Minigame": "|Can Use Drop Bridges|",
+      "Blizland 2 Center": "|Blizland Buttons| AND |Blizland Ski Lifts| AND |Can Use Springs|"
+    }
+  },
+  "Blizland 2 Center": {
+    "connects_to": [
+      "Blizland 2 East",
+      "Warps"
+    ],
+    "exit_requires": {
+      "Blizland 2 East": "|Blizland Ski Lifts| AND |Can Use Spin Dash| AND |Blizland Buttons|",
+      "Warps": ""
+    }
+  },
+  "Blizland 2 East": {
+    "connects_to": [
+      "Blizland Midboss",
+      "Blizland Boss"
+    ],
+    "exit_requires": {
+      "Blizland Midboss": "|Blizland Ski Lifts| AND |Blizland Midboss Ice Wall Removal|",
+      "Blizland Boss": "|Blizland Ski Lifts| AND |Can Use Spin Dash| AND |Can Use Pipes|"
+    }
+  },
+  "Blizland Boss": {}
+}

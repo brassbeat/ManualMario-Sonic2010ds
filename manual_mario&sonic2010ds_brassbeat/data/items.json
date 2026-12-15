@@ -1,0 +1,799 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "name": "Wario",
+      "category": [
+        "Character",
+        "Wario & Waluigi"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Knuckles",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Bowser",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Vector",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Donkey Kong",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Luigi",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Amy",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Mario",
+      "category": [
+        "Character",
+        "Not Paired",
+        "Main Character"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Bowser Jr.",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blaze",
+      "category": [
+        "Character",
+        "Silver & Blaze"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Shadow",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Daisy",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Sonic",
+      "category": [
+        "Character",
+        "Not Paired",
+        "Main Character"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Yoshi",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Metal Sonic",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Tails",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Peach",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Dr. Eggman",
+      "category": [
+        "Character",
+        "Not Paired"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Waluigi",
+      "category": [
+        "Character",
+        "Wario & Waluigi"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Silver",
+      "category": [
+        "Character",
+        "Silver & Blaze"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Stardust Shoes",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Progressive Comet Skis",
+      "category": [
+        "Equipment"
+      ],
+      "count": 2,
+      "progression": true
+    },
+    {
+      "name": "Battle Snow Machine",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Shooting Rifle",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Spark Luge",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Rodeo Bobsleigh",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Fighter's Stick",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blitz Skeleton",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Drift Board",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Planetary Bobsleigh",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Leader's Curling Stone",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Meteor Curling Stone",
+      "category": [
+        "Equipment"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Frostown Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Sparkleton 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Sparkleton 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Polastraits 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Polastraits 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Cubyrinth 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Cubyrinth 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Icepeak 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Icepeak 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blizland 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blizland 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blue Gondolas",
+      "category": [
+        "Travel"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Cannons",
+      "category": [
+        "Travel"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Pink Gondolas",
+      "category": [
+        "Travel"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Yellow Gondolas",
+      "category": [
+        "Travel"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Green Missions",
+      "category": [
+        "Mission Type",
+        "Green Missions Access"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Frostown Midboss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Frostown Boss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Sparkleton Midboss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Sparkleton Boss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Polastraits Midboss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Polastraits Boss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Cubyrinth Midboss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Cubyrinth Boss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Icepeak Midboss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Icepeak Boss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blizland Midboss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blizland Boss Ice Wall Removal",
+      "category": [
+        "Ice Wall Removal"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Springs & Drop Bridges",
+      "category": [
+        "Movement"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Pipes",
+      "category": [
+        "Movement"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Spin Dash",
+      "category": [
+        "Movement"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Mushrooms",
+      "category": [
+        "Movement"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blizland Buttons",
+      "category": [
+        "Movement"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Blizland Ski Lifts",
+      "category": [
+        "Movement"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Power Type Characters",
+      "category": [
+        "Character Bundle"
+      ],
+      "progression": true
+    },
+    {
+      "name": "All-Around Type Characters",
+      "category": [
+        "Character Bundle"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Speed Type Characters",
+      "category": [
+        "Character Bundle"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Skill Type Characters",
+      "category": [
+        "Character Bundle"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Trivia 1",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 2",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 3",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 4",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 5",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 6",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 7",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 8",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 9",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 10",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 11",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 12",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 13",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 14",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 15",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 16",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 17",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 18",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 19",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 20",
+      "category": [
+        "Trivia"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Trivia 1 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 2 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 3 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 4 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 5 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 6 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 7 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 8 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 9 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 10 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 11 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 12 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 13 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 14 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 15 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 16 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 17 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 18 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 19 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trivia 20 Trap",
+      "category": [
+        "Trivia Trap"
+      ],
+      "trap": true
+    }
+  ]
+}

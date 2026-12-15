@@ -1,0 +1,51 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+  "Not Paired": {
+    "hidden": true
+  },
+  "Wario & Waluigi": {
+    "hidden": true
+  },
+  "Silver & Blaze": {
+    "hidden": true
+  },
+  "Main Character": {
+    "hidden": true
+  },
+  "Green Mission Access": {
+    "hidden": true,
+    "yaml_option": [
+      "green_missions"
+    ]
+  },
+  "Green Mission": {
+    "yaml_option": [
+      "green_missions"
+    ]
+  },
+  "Maple Tree": {
+    "yaml_option": [
+      "maple_trees"
+    ]
+  },
+  "Trivia": {
+    "yaml_option": [
+      "!trivia_traps"
+    ]
+  },
+  "Trivia Trap": {
+    "yaml_option": [
+      "trivia_traps"
+    ]
+  },
+  "Character": {
+    "yaml_option": [
+      "!characters_are_bundled"
+    ]
+  },
+  "Character Bundle": {
+    "yaml_option": [
+      "characters_are_bundled"
+    ]
+  }
+}

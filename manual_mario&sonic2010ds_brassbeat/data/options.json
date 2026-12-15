@@ -1,0 +1,54 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.options.schema.json",
+  "user": {
+    "green_missions": {
+      "display_name": "Include Green Missions",
+      "type": "Toggle",
+      "default": false,
+      "group": "Locations",
+      "description": [
+        "Whether to include missions on green signs as checks.",
+        "These are post-game missions that may be a bit harder than the regular ones."
+      ]
+    },
+    "maple_trees": {
+      "display_name": "Include Trivia Maple Trees",
+      "type": "Toggle",
+      "default": false,
+      "group": "Locations",
+      "description": [
+        "Whether to include checks for Maple trees."
+      ]
+    },
+    "trivia_traps": {
+      "display_name": "Maple Trivia Are Traps",
+      "type": "Toggle",
+      "default": false,
+      "group": "Locations",
+      "description": [
+        "Whether trivia items are traps (instead of filler).",
+        "If \"Include Trivia Maple Trees\" is not enabled, this setting does nothing.",
+        "If set to \"true\", you have to either go to Frostown or Record Log to read the corresponding trivia if you receive a trap."
+      ]
+    },
+    "overworld_movement": {
+      "display_name": "Randomize Overworld Movement",
+      "type": "Toggle",
+      "default": false,
+      "group": "Items",
+      "description": [
+        "Whether to randomize overworld movement.",
+        "If enabled, you're not able to use things like springs, pipes, ski lifts in Blizland, etc. until you receive the corresponding item."
+      ]
+    },
+    "characters_are_bundled": {
+      "display_name": "Character Bundles",
+      "type": "Toggle",
+      "default": false,
+      "group": "Items",
+      "description": [
+        "If set to \"true\", characters are bundled by type, and receiving a bundle will unlock all characters of that type. Otherwise, each character is an individual item."
+      ]
+    }
+  }
+}

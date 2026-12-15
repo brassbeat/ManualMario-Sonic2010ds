@@ -1,0 +1,460 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
+  "data": [
+    {
+      "name": "Can Use Springs",
+      "category": [
+        "Movement"
+      ],
+      "requires": "|Has Sonic| AND |Springs & Drop Bridges|"
+    },
+    {
+      "name": "Can Use Pipes",
+      "category": [
+        "Movement"
+      ],
+      "requires": "|Has Mario| AND |Pipes|"
+    },
+    {
+      "name": "Can Use Mushrooms",
+      "category": [
+        "Movement"
+      ],
+      "requires": "|Has Mario| AND |Mushrooms|"
+    },
+    {
+      "name": "Can Use Drop Bridges",
+      "category": [
+        "Movement"
+      ],
+      "requires": "|Has Sonic| AND |Springs & Drop Bridges|"
+    },
+    {
+      "name": "Can Use Spin Dash",
+      "category": [
+        "Movement"
+      ],
+      "requires": "|Has Sonic| AND |Spin Dash|"
+    },
+    {
+      "name": "Has Curling Bowling Boss",
+      "category": [
+        "Endboss Chain"
+      ],
+      "copy_location": "Blizland 2 Dry Bowser Mission"
+    },
+    {
+      "name": "Has Blazing Bobsleigh Boss",
+      "category": [
+        "Endboss Chain"
+      ],
+      "copy_location": "Blizland 2 Bowser & Dr. Eggman Mission 1"
+    },
+    {
+      "name": "Has Fever Hockey Boss",
+      "category": [
+        "Endboss Chain"
+      ],
+      "copy_location": "Blizland 2 Bowser & Dr. Eggman Mission 2"
+    },
+    {
+      "name": "Frostown Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Frostown 2 Warps"
+    },
+    {
+      "name": "Sparkleton 1 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Sparkleton 1 Warp"
+    },
+    {
+      "name": "Sparkleton 2 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Sparkleton 2 Warp"
+    },
+    {
+      "name": "Polastraits 1 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Polastraits 1 Warp"
+    },
+    {
+      "name": "Polastraits 2 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Polastraits 2 Warp"
+    },
+    {
+      "name": "Cubyrinth 1 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Cubyrinth 1 Warp"
+    },
+    {
+      "name": "Cubyrinth 2 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Cubyrinth 2 Warp"
+    },
+    {
+      "name": "Icepeak 1 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Icepeak 1 Warp"
+    },
+    {
+      "name": "Icepeak 2 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Icepeak 2 Warp"
+    },
+    {
+      "name": "Blizland 1 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Blizland 1 Warp"
+    },
+    {
+      "name": "Blizland 2 Warp Registered",
+      "category": [
+        "Warp Registered"
+      ],
+      "copy_location": "Blizland 2 Warp"
+    },
+    {
+      "name": "Has Frostown Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Frostown Warp| OR |Frostown Warp Registered|"
+    },
+    {
+      "name": "Has Sparkleton 1 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Sparkleton 1 Warp| OR |Sparkleton 1 Warp Registered|"
+    },
+    {
+      "name": "Has Sparkleton 2 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Sparkleton 2 Warp| OR |Sparkleton 2 Warp Registered|"
+    },
+    {
+      "name": "Has Polastraits 1 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Polastraits 1 Warp| OR |Polastraits 1 Warp Registered|"
+    },
+    {
+      "name": "Has Polastraits 2 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Polastraits 2 Warp| OR |Polastraits 2 Warp Registered|"
+    },
+    {
+      "name": "Has Cubyrinth 1 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Cubyrinth 1 Warp| OR |Cubyrinth 1 Warp Registered|"
+    },
+    {
+      "name": "Has Cubyrinth 2 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Cubyrinth 2 Warp| OR |Cubyrinth 2 Warp Registered|"
+    },
+    {
+      "name": "Has Icepeak 1 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Icepeak 1 Warp| OR |Icepeak 1 Warp Registered|"
+    },
+    {
+      "name": "Has Icepeak 2 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Icepeak 2 Warp| OR |Icepeak 2 Warp Registered|"
+    },
+    {
+      "name": "Has Blizland 1 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Blizland 1 Warp| OR |Blizland 1 Warp Registered|"
+    },
+    {
+      "name": "Has Blizland 2 Warp",
+      "category": [
+        "Has Warp"
+      ],
+      "requires": "|Blizland 2 Warp| OR |Blizland 2 Warp Registered|"
+    },
+    {
+      "name": "Can Do Pair Missions",
+      "category": [
+        "Pair Access"
+      ],
+      "requires": "|@Character:2| OR |@Character Bundle|"
+    },
+    {
+      "name": "Can Challenge Silver & Blaze",
+      "category": [
+        "Pair Access"
+      ],
+      "requires": "|@Main Character:2| OR |@Not Paired| OR |@Wario & Waluigi| OR |@Character Bundle|"
+    },
+    {
+      "name": "Can Challenge Wario & Waluigi",
+      "category": [
+        "Pair Access"
+      ],
+      "requires": "|@Main Character:2| OR |@Not Paired| OR |@Silver & Blaze| OR |@Character Bundle|"
+    },
+    {
+      "name": "Has Icepeak 1 Access",
+      "category": [
+        "Region Access"
+      ],
+      "copy_location": "Icepeak 1 Warp"
+    },
+    {
+      "name": "Has Frostown Midboss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Frostown 1 Bowser Jr. Mission"
+    },
+    {
+      "name": "Has Frostown Boss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Frostown 2 Eggman Nega Mission"
+    },
+    {
+      "name": "Has Sparkleton Midboss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Sparkleton 1 Metal Sonic Mission"
+    },
+    {
+      "name": "Has Sparkleton Boss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Sparkleton 2 Dry Bowser Mission"
+    },
+    {
+      "name": "Has Polastraits Midboss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Polastraits 1 King Boo Mission"
+    },
+    {
+      "name": "Has Polastraits Boss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Polastraits 2 Eggman Nega Mission"
+    },
+    {
+      "name": "Has Cubyrinth Midboss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Cubyrinth 1 Jet Mission"
+    },
+    {
+      "name": "Has Cubyrinth Boss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Cubyrinth 2 Big Bullet Bill Mission"
+    },
+    {
+      "name": "Has Icepeak Midboss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Icepeak 1 Dry Bones Mission"
+    },
+    {
+      "name": "Has Icepeak Boss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Icepeak 2 Rouge Mission"
+    },
+    {
+      "name": "Has Blizland Midboss",
+      "category": [
+        "Has Boss Access"
+      ],
+      "copy_location": "Blizland 1 Omega Mission"
+    },
+    {
+      "name": "Has Wario",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Wario| OR |Power Type Characters|"
+    },
+    {
+      "name": "Has Knuckles",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Knuckles| OR |Power Type Characters|"
+    },
+    {
+      "name": "Has Bowser",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Bowser| OR |Power Type Characters|"
+    },
+    {
+      "name": "Has Vector",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Vector| OR |Power Type Characters|"
+    },
+    {
+      "name": "Has Donkey Kong",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Donkey Kong| OR |Power Type Characters|"
+    },
+    {
+      "name": "Has Luigi",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Luigi| OR |All-Around Type Characters|"
+    },
+    {
+      "name": "Has Amy",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Amy| OR |All-Around Type Characters|"
+    },
+    {
+      "name": "Has Mario",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Mario| OR |All-Around Type Characters|"
+    },
+    {
+      "name": "Has Bowser Jr.",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Bowser Jr.| OR |All-Around Type Characters|"
+    },
+    {
+      "name": "Has Blaze",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Blaze| OR |All-Around Type Characters|"
+    },
+    {
+      "name": "Has Shadow",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Shadow| OR |Speed Type Characters|"
+    },
+    {
+      "name": "Has Daisy",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Daisy| OR |Speed Type Characters|"
+    },
+    {
+      "name": "Has Sonic",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Sonic| OR |Speed Type Characters|"
+    },
+    {
+      "name": "Has Yoshi",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Yoshi| OR |Speed Type Characters|"
+    },
+    {
+      "name": "Has Metal Sonic",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Metal Sonic| OR |Speed Type Characters|"
+    },
+    {
+      "name": "Has Tails",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Tails| OR |Skill Type Characters|"
+    },
+    {
+      "name": "Has Peach",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Peach| OR |Skill Type Characters|"
+    },
+    {
+      "name": "Has Dr. Eggman",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Dr. Eggman| OR |Skill Type Characters|"
+    },
+    {
+      "name": "Has Waluigi",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Waluigi| OR |Skill Type Characters|"
+    },
+    {
+      "name": "Has Silver",
+      "category": [
+        "Character Access"
+      ],
+      "requires": "|Silver| OR |Skill Type Characters|"
+    }
+  ]
+}

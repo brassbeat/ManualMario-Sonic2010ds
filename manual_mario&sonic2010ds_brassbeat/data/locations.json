@@ -1,0 +1,1363 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "Frostown 1 Unattended Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 1",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Frostown 1 Green Mission Right Side",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Frostown 1",
+      "requires": "|Progressive Comet Skis:1| AND |Green Missions|"
+    },
+    {
+      "name": "Frostown 1 Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Frostown 1"
+    },
+    {
+      "name": "Frostown 1 Tails Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Frostown 1",
+      "requires": "|Has Tails|"
+    },
+    {
+      "name": "Frostown 1 Bowser Jr. Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Midboss",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Frostown Behind Tails Gate Green Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Tails Gate",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown Behind Tails Gate Red Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Tails Gate",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Frostown Behind Tails Gate White Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Tails Gate",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Frostown Behind Tails Gate Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Frostown Behind Tails Gate"
+    },
+    {
+      "name": "Frostown 2 Luigi Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown 2 Pink Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown 2 Red Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown 2 Yellow Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Frostown 2 Tails Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown 2 Pink Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown 2 Green Mission in Spring Area",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Progressive Comet Skis:1| AND |Can Use Springs| AND |Green Missions|"
+    },
+    {
+      "name": "Frostown 2 West Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Frostown 2"
+    },
+    {
+      "name": "Frostown 2 Chest in Spring Area",
+      "category": [
+        "Chest"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Can Use Springs|"
+    },
+    {
+      "name": "Frostown 2 Peach Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Has Peach|"
+    },
+    {
+      "name": "Frostown 2 Amy Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Frostown 2",
+      "requires": "|Has Amy|"
+    },
+    {
+      "name": "Frostown 2 Warps",
+      "category": [
+        "Warp"
+      ],
+      "region": "Frostown 2"
+    },
+    {
+      "name": "Frostown 2 Eggman Nega Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Boss",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown Behind Thwomp Green Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Thwomp",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Frostown Behind Thwomp Knuckles Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Thwomp",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Frostown Behind Thwomp Yellow Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Thwomp",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown Behind Thwomp Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Frostown Behind Thwomp"
+    },
+    {
+      "name": "Frostown Behind Amy Gate Yellow Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Amy Gate",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown Behind Amy Gate Blue Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Amy Gate",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Frostown Behind Amy Gate Blue Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Frostown Behind Amy Gate",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Sparkleton 1 Blue Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 1",
+      "requires": "|Progressive Comet Skis:2|"
+    },
+    {
+      "name": "Sparkleton 1 Goomba Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 1",
+      "requires": "|Battle Snow Machine|"
+    },
+    {
+      "name": "Sparkleton 1 Peach Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 1",
+      "requires": "|Battle Snow Machine| AND |Can Use Springs|"
+    },
+    {
+      "name": "Sparkleton 1 Blue Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 1",
+      "requires": "|Battle Snow Machine|"
+    },
+    {
+      "name": "Sparkleton 1 Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Sparkleton 1"
+    },
+    {
+      "name": "Sparkleton 1 Luigi Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Sparkleton 1",
+      "requires": "|Has Luigi|"
+    },
+    {
+      "name": "Sparkleton 1 Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Sparkleton 1",
+      "requires": "|Has Luigi|"
+    },
+    {
+      "name": "Sparkleton 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Sparkleton 1"
+    },
+    {
+      "name": "Sparkleton 1 Metal Sonic Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Midboss",
+      "requires": "|Progressive Comet Skis:2|"
+    },
+    {
+      "name": "Sparkleton 2 White Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 2",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Sparkleton 2 Amy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 2",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Sparkleton 2 Red Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Sparkleton 2 Green Mission Bottom-Left",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Sparkleton 2",
+      "requires": "|Progressive Comet Skis:2| AND |Green Missions|"
+    },
+    {
+      "name": "Sparkleton 2 North Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Sparkleton 2"
+    },
+    {
+      "name": "Sparkleton 2 Center Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Sparkleton 2",
+      "requires": "|Can Use Pipes|"
+    },
+    {
+      "name": "Sparkleton 2 Yoshi Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Sparkleton 2",
+      "requires": "|Has Yoshi| AND |Can Use Pipes|"
+    },
+    {
+      "name": "Sparkleton 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Sparkleton 2"
+    },
+    {
+      "name": "Sparkleton 2 Dry Bowser Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Boss",
+      "requires": "|Progressive Comet Skis:1| AND |Can Use Pipes|"
+    },
+    {
+      "name": "Sparkleton Behind Yoshi Gate Yellow Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Behind Yoshi Gate",
+      "requires": "|Progressive Comet Skis:2|"
+    },
+    {
+      "name": "Sparkleton Behind Yoshi Gate Pink Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Behind Yoshi Gate",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Sparkleton Behind Yoshi Gate Penguin Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Behind Yoshi Gate",
+      "requires": "|Progressive Comet Skis:1| AND |Can Use Springs|"
+    },
+    {
+      "name": "Sparkleton Behind Yoshi Gate Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Sparkleton Behind Yoshi Gate"
+    },
+    {
+      "name": "Sparkleton 2 Shadow Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Sparkleton in Front of Shadow Gate",
+      "requires": "|Has Shadow|"
+    },
+    {
+      "name": "Sparkleton Behind Shadow Gate Green Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Behind Shadow Gate",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Sparkleton Behind Shadow Gate Yellow Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Behind Shadow Gate",
+      "requires": "|Shooting Rifle|"
+    },
+    {
+      "name": "Sparkleton Behind Shadow Gate Dark Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Sparkleton Behind Shadow Gate",
+      "requires": "|Battle Snow Machine| AND |Can Use Pipes|"
+    },
+    {
+      "name": "Sparkleton Behind Shadow Gate Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Sparkleton Behind Shadow Gate",
+      "requires": "|Can Use Springs|"
+    },
+    {
+      "name": "Polastraits 1 Yellow Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 1",
+      "requires": "|Spark Luge|"
+    },
+    {
+      "name": "Polastraits 1 Big the Cat Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 1",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Polastraits 1 Pink Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 1",
+      "requires": "|Rodeo Bobsleigh| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Polastraits 1 Yoshi Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 1",
+      "requires": "|Spark Luge|"
+    },
+    {
+      "name": "Polastraits 1 Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Polastraits 1"
+    },
+    {
+      "name": "Polastraits 1 Knuckles Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Polastraits 1",
+      "requires": "|Has Knuckles|"
+    },
+    {
+      "name": "Polastraits 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Polastraits 1"
+    },
+    {
+      "name": "Polastraits 1 King Boo Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Midboss",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Polastraits Ice Rink White Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Ice Rink",
+      "requires": "|Blitz Skeleton|"
+    },
+    {
+      "name": "Polastraits Ice Rink Red Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Ice Rink",
+      "requires": "|Fighter's Stick| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Polastraits Ice Rink Wario & Waluigi Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Ice Rink",
+      "requires": "|Rodeo Bobsleigh| AND |Can Challenge Wario & Waluigi| AND |Can Use Mushrooms|"
+    },
+    {
+      "name": "Polastraits Ice Rink Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Polastraits Ice Rink"
+    },
+    {
+      "name": "Polastraits Ice Rink Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Polastraits Ice Rink",
+      "requires": "|Can Use Mushrooms|"
+    },
+    {
+      "name": "Polastraits 2 Silver & Blaze Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 2 South",
+      "requires": "|Fighter's Stick| AND |Can Challenge Silver & Blaze|"
+    },
+    {
+      "name": "Polastraits 2 Green Mission Below King Boo",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Polastraits 2 South",
+      "requires": "|Rodeo Bobsleigh| AND |Can Do Pair Missions| AND |Green Missions| "
+    },
+    {
+      "name": "Polastraits 2 Green Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 2 Center",
+      "requires": "|Fighter's Stick| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Polastraits 2 Green Mission Near Ice Rink",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Polastraits 2 Center",
+      "requires": "|Spark Luge| AND |Green Missions|"
+    },
+    {
+      "name": "Polastraits 2 Cream Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 2 Center",
+      "requires": "|Spark Luge| "
+    },
+    {
+      "name": "Polastraits 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Polastraits 2 Center"
+    },
+    {
+      "name": "Polastraits 2 Green Mission Near Maple Tree",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Polastraits 2 North",
+      "requires": "|Progressive Comet Skis:1| AND |Green Missions|"
+    },
+    {
+      "name": "Polastraits 2 Pink Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits 2 North",
+      "requires": "|Blitz Skeleton| "
+    },
+    {
+      "name": "Polastraits 2 Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Polastraits 2 North"
+    },
+    {
+      "name": "Polastraits 2 Donkey Kong Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Polastraits 2 North",
+      "requires": "|Has Donkey Kong| "
+    },
+    {
+      "name": "Polastraits 2 Eggman Nega Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Boss",
+      "requires": "|Blitz Skeleton|"
+    },
+    {
+      "name": "Polastraits Race Area Green Mission on Course",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Polastraits Race Area",
+      "requires": "|Blitz Skeleton| AND |Green Missions|"
+    },
+    {
+      "name": "Polastraits Race Area Blue Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Behind Race",
+      "requires": "|Fighter's Stick| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Polastraits Race Area Dark Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Behind Race",
+      "requires": "|Rodeo Bobsleigh| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Polastraits Race Area Blue Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Polastraits Behind Race",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Polastraits Race Area Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Polastraits Behind Race"
+    },
+    {
+      "name": "Cubyrinth 1 Birdo Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Cubyrinth 1 Shadow Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Cubyrinth 1 Dark Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Fighter's Stick| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Cubyrinth 1 Yellow Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Drift Board|"
+    },
+    {
+      "name": "Cubyrinth 1 East Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Cubyrinth 1"
+    },
+    {
+      "name": "Cubyrinth 1 Northwest Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Cubyrinth 1"
+    },
+    {
+      "name": "Cubyrinth 1 Chest Near Start",
+      "category": [
+        "Chest"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Has Silver|"
+    },
+    {
+      "name": "Cubyrinth 1 Silver Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Has Silver|"
+    },
+    {
+      "name": "Cubyrinth 1 Vector Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Cubyrinth 1",
+      "requires": "|Has Vector|"
+    },
+    {
+      "name": "Cubyrinth 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Cubyrinth 1"
+    },
+    {
+      "name": "Cubyrinth 1 Jet Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Midboss",
+      "requires": "|Drift Board|"
+    },
+    {
+      "name": "Cubyrinth Behind Charmy Green Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Behind Charmy",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Cubyrinth Behind Charmy Pink Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Behind Charmy",
+      "requires": "|Drift Board|"
+    },
+    {
+      "name": "Cubyrinth Behind Charmy Yellow Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Behind Charmy",
+      "requires": "|Fighter's Stick| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Cubyrinth 2 Dark Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 2",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Cubyrinth 2 Green Mission Above Secret Room",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Cubyrinth 2",
+      "requires": "|Planetary Bobsleigh| AND |Can Do Pair Missions| AND |Green Missions|"
+    },
+    {
+      "name": "Cubyrinth 2 Silver & Blaze Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 2",
+      "requires": "|Fighter's Stick| AND |Can Challenge Silver & Blaze|"
+    },
+    {
+      "name": "Cubyrinth 2 Red Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth 2",
+      "requires": "|Planetary Bobsleigh| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Cubyrinth 2 South-West Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Cubyrinth 2"
+    },
+    {
+      "name": "Cubyrinth 2 North-West Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Cubyrinth 2"
+    },
+    {
+      "name": "Cubyrinth 2 South-East Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Cubyrinth 2"
+    },
+    {
+      "name": "Cubyrinth 2 North-West Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Cubyrinth 2"
+    },
+    {
+      "name": "Cubyrinth 2 Waluigi Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Cubyrinth 2",
+      "requires": "|Has Waluigi|"
+    },
+    {
+      "name": "Cubyrinth 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Cubyrinth 2"
+    },
+    {
+      "name": "Cubyrinth 2 Big Bullet Bill Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Boss",
+      "requires": "|Planetary Bobsleigh| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Cubyrinth Secret Room Green Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Secret Room",
+      "requires": "|Planetary Bobsleigh| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Cubyrinth Secret Room Red Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Secret Room",
+      "requires": "|Drift Board|"
+    },
+    {
+      "name": "Cubyrinth Secret Room Green Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Cubyrinth Secret Room",
+      "requires": "|Fighter's Stick| AND |Can Do Pair Missions|"
+    },
+    {
+      "name": "Cubyrinth Secret Room Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Cubyrinth Secret Room"
+    },
+    {
+      "name": "Icepeak 1 Green Mission on Island North-West",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Progressive Comet Skis:1| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 1 Green Mission on Island North-East",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Leader's Curling Stone| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 1 Green Mission on Island Center",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Drift Board| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 1 Green Mission on Island South-West",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Stardust Shoes| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 1 Green Mission on Island South-East",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Stardust Shoes| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 1 White Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Leader's Curling Stone|"
+    },
+    {
+      "name": "Icepeak 1 Penguin Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Progressive Comet Skis:1| AND |Can Use Mushrooms|"
+    },
+    {
+      "name": "Icepeak 1 Donkey Kong Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Progressive Comet Skis:1|"
+    },
+    {
+      "name": "Icepeak 1 Blaze Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Has Blaze|"
+    },
+    {
+      "name": "Icepeak 1 Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Has Blaze|"
+    },
+    {
+      "name": "Icepeak 1 East Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Icepeak 1"
+    },
+    {
+      "name": "Icepeak 1 West Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Icepeak 1",
+      "requires": "|Has Blaze|"
+    },
+    {
+      "name": "Icepeak 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Icepeak 1"
+    },
+    {
+      "name": "Icepeak 1 Dry Bones Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak Midboss",
+      "requires": "|Leader's Curling Stone|"
+    },
+    {
+      "name": "Icepeak 2 Green Mission Near Flower Field",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Leader's Curling Stone| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 2 Vector Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Icepeak 2 Pink Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Icepeak 2 Green Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Icepeak 2 Green Mission Far East",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Progressive Comet Skis:1| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 2 Green Mission Above Waterfall",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Drift Board| AND |Green Missions|"
+    },
+    {
+      "name": "Icepeak 2 Center Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Has Icepeak 1 Access|"
+    },
+    {
+      "name": "Icepeak 2 East Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Icepeak 2"
+    },
+    {
+      "name": "Icepeak 2 Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Can Use Spin Dash|"
+    },
+    {
+      "name": "Icepeak 2 Daisy Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Icepeak 2",
+      "requires": "|Has Daisy|"
+    },
+    {
+      "name": "Icepeak 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Icepeak 2"
+    },
+    {
+      "name": "Icepeak 2 Rouge Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak Boss",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Icepeak Behind Flower Field Red Shy Guy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak Behind Flower Field",
+      "requires": "|Drift Board|"
+    },
+    {
+      "name": "Icepeak Behind Flower Field Dark Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak Behind Flower Field",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Icepeak Behind Flower Field Lakitu Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak Behind Flower Field",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Icepeak Behind Flower Field Wario & Waluigi Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Icepeak Behind Flower Field",
+      "requires": "|Drift Board| AND |Can Use Pipes|"
+    },
+    {
+      "name": "Icepeak Behind Flower Field Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Icepeak Behind Flower Field"
+    },
+    {
+      "name": "Icepeak Behind Flower Field Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Icepeak Behind Flower Field",
+      "requires": "|Can Use Pipes|"
+    },
+    {
+      "name": "Blizland 1 Penguin Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 1 West",
+      "requires": "|Stardust Shoes| AND |Can Use Springs| AND |Blizland Buttons| "
+    },
+    {
+      "name": "Blizland 1 Green Mission Near Chest",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Blizland 1 West",
+      "requires": "|Stardust Shoes| AND |Can Use Springs| AND |Green Missions|"
+    },
+    {
+      "name": "Blizland 1 Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Blizland 1 West",
+      "requires": "|Can Use Springs| "
+    },
+    {
+      "name": "Blizland 1 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Blizland 1 West"
+    },
+    {
+      "name": "Blizland 1 Green Mission In Crate Maze",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Blizland 1 East",
+      "requires": "|Meteor Curling Stone| AND |Green Missions|"
+    },
+    {
+      "name": "Blizland 1 Blue Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 1 East",
+      "requires": "|Stardust Shoes| AND |Can Use Drop Bridges| "
+    },
+    {
+      "name": "Blizland 1 Daisy Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 1 East",
+      "requires": "|Stardust Shoes| AND |Blizland Ski Lifts|"
+    },
+    {
+      "name": "Blizland 1 Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Blizland 1 East"
+    },
+    {
+      "name": "Blizland 1 Omega Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland Midboss",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Blizland 2 Green Mission West of Omega",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Blizland 2 Before Wario Minigame",
+      "requires": "|Drift Board| AND |Green Missions|"
+    },
+    {
+      "name": "Blizland 2 Green Mission South of Omega",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Blizland 2 Before Wario Minigame",
+      "requires": "|Drift Board| AND |Green Missions|"
+    },
+    {
+      "name": "Blizland 2 Wario Minigame",
+      "category": [
+        "Minigame"
+      ],
+      "region": "Blizland 2 Wario Minigame",
+      "requires": "|Has Wario|"
+    },
+    {
+      "name": "Blizland 2 Green Mission After Blue Platform",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Blizland 2 West",
+      "requires": "|Stardust Shoes| AND |Green Missions|"
+    },
+    {
+      "name": "Blizland 2 Pink Toad Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 2 West",
+      "requires": "|Meteor Curling Stone| AND |Can Use Mushrooms|"
+    },
+    {
+      "name": "Blizland 2 Lakitu Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 2 West",
+      "requires": "|Stardust Shoes| AND |Blizland Buttons|"
+    },
+    {
+      "name": "Blizland 2 West Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Blizland 2 West"
+    },
+    {
+      "name": "Blizland 2 West Chest",
+      "category": [
+        "Chest"
+      ],
+      "region": "Blizland 2 West",
+      "requires": "|Can Use Mushrooms|"
+    },
+    {
+      "name": "Blizland 2 Warp",
+      "category": [
+        "Warp"
+      ],
+      "region": "Blizland 2 Center"
+    },
+    {
+      "name": "Blizland 2 Dark Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 2 East",
+      "requires": "|Stardust Shoes|"
+    },
+    {
+      "name": "Blizland 2 Green Mission in Lift Maze",
+      "category": [
+        "Green Mission"
+      ],
+      "region": "Blizland 2 East",
+      "requires": "|Meteor Curling Stone| AND |Green Missions|"
+    },
+    {
+      "name": "Blizland 2 Yellow Chao Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland 2 East",
+      "requires": "|Drift Board|"
+    },
+    {
+      "name": "Blizland 2 East Maple Tree",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Blizland 2 East"
+    },
+    {
+      "name": "Blizland 2 Maple Tree in Pipe Maze",
+      "category": [
+        "Maple Tree"
+      ],
+      "region": "Blizland 2 East",
+      "requires": "|Can Use Pipes|"
+    },
+    {
+      "name": "Blizland 2 Chest in Pipe Maze",
+      "category": [
+        "Chest"
+      ],
+      "region": "Blizland 2 East",
+      "requires": "|Can Use Pipes|"
+    },
+    {
+      "name": "Blizland 2 Dry Bowser Mission",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland Boss",
+      "requires": "|Meteor Curling Stone|"
+    },
+    {
+      "name": "Blizland 2 Bowser & Dr. Eggman Mission 1",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland Boss",
+      "requires": "|Planetary Bobsleigh| AND |Has Curling Bowling Boss| AND |Has Mario| AND |Has Sonic|"
+    },
+    {
+      "name": "Blizland 2 Bowser & Dr. Eggman Mission 2",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland Boss",
+      "requires": "|Fighter's Stick| AND |Has Blazing Bobsleigh Boss|"
+    },
+    {
+      "name": "Blizland 2 Bowser & Dr. Eggman Mission 3",
+      "category": [
+        "Mission"
+      ],
+      "region": "Blizland Boss",
+      "requires": "|Drift Board| AND |Has Fever Hockey Boss|",
+      "victory": true
+    }
+  ]
+}

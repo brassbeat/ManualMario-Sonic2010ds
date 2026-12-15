@@ -1,0 +1,100 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "Mario & Sonic At the Olympic Winter Games (2010)",
+  "creator": "Brassbeat",
+  "filler_item_name": "Olympic Cheers",
+  "death_link": true,
+  "starting_items": [
+    {
+      "items": [
+        "Mario",
+        "Sonic"
+      ],
+      "random": 1
+    },
+    {
+      "items": [
+        "Frostown Warp",
+        "Sparkleton 1 Warp",
+        "Sparkleton 2 Warp",
+        "Polastraits 1 Warp",
+        "Cubyrinth 1 Warp",
+        "Cubyrinth 2 Warp",
+        "Icepeak 1 Warp",
+        "Icepeak 2 Warp"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Frostown Warp",
+      "items": [
+        "Stardust Shoes",
+        "Peach",
+        "Amy"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Sparkleton 1 Warp",
+      "items": [
+        "Battle Snow Machine",
+        "Luigi"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Sparkleton 2 Warp",
+      "items": [
+        "Shooting Rifle"
+      ]
+    },
+    {
+      "if_previous_item": "Polastraits 1 Warp",
+      "items": [
+        "Spark Luge",
+        "Knuckles"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Cubyrinth 1 Warp",
+      "items": [
+        "Drift Board",
+        "Silver",
+        "Vector"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Cubyrinth 2 Warp",
+      "items": [
+        "Waluigi"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Icepeak 1 Warp",
+      "items": [
+        "Leader's Curling Stone",
+        "Blaze"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Icepeak 2 Warp",
+      "items": [
+        "Stardust Shoes",
+        "Daisy"
+      ],
+      "random": 1
+    },
+    {
+      "item_categories": [
+        "Movement"
+      ],
+      "yaml_option": [
+        "!overworld_movement"
+      ]
+    }
+  ]
+}
