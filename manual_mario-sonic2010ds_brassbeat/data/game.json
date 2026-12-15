@@ -1,6 +1,6 @@
 {
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
-  "game": "Mario & Sonic At the Olympic Winter Games (2010)",
+  "game": "Mario & Sonic At the Olympic Winter Games (DS)",
   "creator": "Brassbeat",
   "filler_item_name": "Olympic Cheers",
   "death_link": true,
