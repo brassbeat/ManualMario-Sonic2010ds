@@ -355,7 +355,7 @@
     ],
     "exit_requires": {
       "Blizland 1 West": "|Can Use Pipes| OR (|Blizland Ski Lifts| AND |Can Use Drop Bridges|)",
-      "Blizland Midboss": "|Blizland Midboss Ice Wall Removal| AND |Blizland Ski Lifts| AND |Can Use Drop Bridges|",
+      "Blizland Midboss": "|Blizland Midboss Ice Wall Removal| AND |Blizland Ski Lifts|",
       "Sparkleton Behind Yoshi Gate": "|Pink Gondolas|"
     }
   },
