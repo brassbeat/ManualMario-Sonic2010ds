@@ -51,7 +51,6 @@
   },
   "Frostown Behind Tails Gate": {},
   "Frostown 2": {
-    "starting": "false",
     "connects_to": [
       "Frostown Midboss",
       "Frostown Boss",
