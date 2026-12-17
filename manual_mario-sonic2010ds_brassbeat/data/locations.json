@@ -1192,7 +1192,7 @@
         "Mission"
       ],
       "region": "Blizland 1 East",
-      "requires": "|Stardust Shoes| AND |Blizland Ski Lifts|"
+      "requires": "|Stardust Shoes| AND |Blizland Ski Lifts| AND |Can Use Drop Bridges|"
     },
     {
       "name": "Blizland 1 Maple Tree",
