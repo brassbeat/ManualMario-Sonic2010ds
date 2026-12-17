@@ -1,6 +1,8 @@
 {
-	"game": "Mario & Sonic at the Winter Olympic Games (DS)",
+	"game": "Manual_Mario & Sonic at the Winter Olympic Games (DS)_Brassbeat",
 	"minimum_ap_version": "0.6.7",
-	"world_version": "0.1.0",
-	"authors": ["Brassbeat"]
+	"world_version": "0.1.2",
+	"authors": ["Brassbeat"],
+	"compatible_version": 7,
+	"version": 7
 }
